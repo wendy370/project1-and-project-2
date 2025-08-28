@@ -1,0 +1,37 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.blog_header {
+    display: flex;
+    justify-content: space-between;
+    margin: 21px 74px;
+}
+
+.blogger_info {
+    display: flex;
+    align-items: center;
+    background-color: grey;
+    padding: 7px;
+    border-radius: 7px;
+}
+
+.blogger_info img {
+    border-radius: 50%;
+    margin-right: 15px;
+}
+
+.blog_content {
+    display: flex;
+    margin: 12px 74px;
+    align-items: center;
+    border-bottom: 1px solid grey;
+    padding-bottom: 4px;
+    width: 60%;
+}
+
+.blog_content img {
+    border-radius: 12px;
+    margin-right: 12px;
+}
